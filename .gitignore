@@ -1,0 +1,9 @@
+# MSI binaries should be attached to GitHub Releases, not committed to git.
+*.msi
+*.exe
+*.zip
+*.7z
+
+# Generated public release folders can be copied here for review, but binaries
+# should remain release assets.
+artifacts/
